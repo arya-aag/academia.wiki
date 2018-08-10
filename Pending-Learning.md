@@ -39,3 +39,21 @@ _Note: need to research if this is the same command across different terminals a
 list of several other things that can be done in js console other can _log info warn error etc_
 
 [freecodecamp - How you can improve your workflow using the JavaScript](https://medium.freecodecamp.org/how-you-can-improve-your-workflow-using-the-javascript-console-bdd7823a9472?gi=3744bacac30e)
+
+### java, maven, add custom external JAR into maven project as dependency
+
+* install the JARs into your local maven repository using:
+
+  `mvn install:install-file -Dfile=non-maven-proj.jar -DgroupId=some.group -DartifactId=non-maven-proj -Dversion=1 -Dpackaging=jar -DgeneratePom=true`
+
+* Copy the entire directory structure from your local repository to your in-project repository and include it in your pom.xml like:
+
+  ``` xml
+  <repository>
+    <id>in-project</id>
+    <name>In Project Repo</name>
+    <url>file://${project.basedir}/lib</url>
+  </repository>
+  ```
+
+* Include it like a normal dependency
