@@ -1,4 +1,4 @@
-# Pending Learning
+# Pending Items
 
 **Welcome to the pending section of academia wiki! Items listed here will be moved over time to their respective folders.**
 
@@ -39,3 +39,7 @@ launch.json configuration:
 ```
 
 Reference: [Medium link](https://medium.com/@JSantaCL/how-to-debug-an-angular-app-using-vs-code-and-chromium-7eb60b0b0cee)
+
+## chromium/chrome, disable web security (like CORS etc)
+
+`chromium-browser --disable-web-security --user-data-dir="[some directory here]"`
