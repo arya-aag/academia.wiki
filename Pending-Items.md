@@ -43,3 +43,11 @@ Reference: [Medium link](https://medium.com/@JSantaCL/how-to-debug-an-angular-ap
 ## chromium/chrome, disable web security (like CORS etc)
 
 `chromium-browser --disable-web-security --user-data-dir="[some directory here]"`
+
+## css, focus, outline
+
+`:focus:not(:focus-visible) { outline: none }`
+
+> Gets rid of the annoying outline for mouse users but preserves it for keyboard users, and is ignored by browsers that don’t support :focus-visible.
+
+Reference: [twitter](https://twitter.com/LeaVerou/status/1045768279753666562)
