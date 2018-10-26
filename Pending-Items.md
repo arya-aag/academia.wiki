@@ -51,14 +51,3 @@ Reference: [Medium link](https://medium.com/@JSantaCL/how-to-debug-an-angular-ap
 > Gets rid of the annoying outline for mouse users but preserves it for keyboard users, and is ignored by browsers that don’t support :focus-visible.
 
 Reference: [twitter](https://twitter.com/LeaVerou/status/1045768279753666562)
-
-## angular, forms, validator
-
-Create a stackblitz example to understand the difference between below code and [this example code](https://angular.io/guide/form-validation#custom-validators) in Angular's documentation.
-
-```typescript
-export const noPastDate = (control: AbstractControl)" {[key:string]:any} | null => {
-  // check here
-  return something;
-}
-```
